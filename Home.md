@@ -1,1 +1,1 @@
-Welcome to the GrocerEase wiki!
+Welcome to the GrocerEase Wiki!
