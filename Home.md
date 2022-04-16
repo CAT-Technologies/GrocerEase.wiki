@@ -12,4 +12,4 @@ According to a blog published on [Forbes Technology Council](https://www.forbes.
   <img src="https://www.maximizemarketresearch.com/wp-content/uploads/2020/06/Global-Autonomous-Robot-Market.png" alt="statistics" width="400"/>
 </p>
 
-Currently, the *retail* sector is in the process of adopting this technology, we are at the forefront of experimenting with this technology by launching our first product *GrocerEase*.
+Currently, as the *retail* sector is in the process of adopting this technology, we are at the forefront of experimenting with this technology by launching our first product *GrocerEase*.
