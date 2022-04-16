@@ -6,10 +6,10 @@ Welcome to the [GrocerEase](https://github.com/CAT-Technologies/GrocerEase) Wiki
 
 # About us
 ## Motivation
-According to a blog published on [Forbes Technology Council](https://www.forbes.com/sites/forbestechcouncil/2022/02/14/autonomous-vehicles-and-their-impact-on-the-economy/?sh=291f6cb60def), the market for *Autonomous Vehicles* has garnered a total global investment of more that *$200 billion US Dollars*. Incumbents of several industries and industry verticals, including transportation & logistics, automotive, and food & beverages, are adopting autonomous vehicles as illustrated below graphically.
+According to a blog published on [Forbes Technology Council](https://www.forbes.com/sites/forbestechcouncil/2022/02/14/autonomous-vehicles-and-their-impact-on-the-economy/?sh=291f6cb60def), the market for *Autonomous Vehicles* has garnered a total global investment of more than *$200 billion US Dollars*. Incumbents of several industries and industry verticals, including transportation & logistics, automotive, and food & beverages, are adopting autonomous vehicles as illustrated below graphically.
 
 <p align="center">
-  <img src="https://www.grandviewresearch.com/static/img/research/asia-pacific-autonomous-mobile-robots-market.png" alt="statistics" width="400"/>
+  <img src="https://www.maximizemarketresearch.com/wp-content/uploads/2020/06/Global-Autonomous-Robot-Market.png" alt="statistics" width="400"/>
 </p>
 
 Currently, the *retail* sector is in the process of adopting this technology, we are at the forefront of experimenting with this technology by launching our first product *GrocerEase*.
