@@ -15,4 +15,4 @@ According to a blog published on [Forbes Technology Council](https://www.forbes.
 Currently, as the *retail* sector is in the process of adopting this technology, we are at the forefront of experimenting with this technology by launching our first product *GrocerEase*.
 
 ## GrocerEase: A revolution that's made in the UK, for the world
-GrocerEase is our first indigenously developed, designed, and manufactured prototype of an autonomous cart. Its core is built on raspberry-pi4. It is primarily designed to assist a human in the supermarket as an autonomous goods carrier.  
+GrocerEase is an open-source project with the objective of building an autonomous cart prototype that uses Bluetooth to track and follow the user.
