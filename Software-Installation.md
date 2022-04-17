@@ -83,15 +83,11 @@ git clone https://github.com/WiringPi/WiringPi.git
 cd WiringPi
 ```
 
-5. It is highly recommended to pull the latest updates. To do so, run this command
-```bash
-git pull origin
-```
-
-6. To build the library, run the following command. This builds the file from the source and installs the targets.
+5. To build the library, run the following command. This builds the file from the source and installs the targets.
 ```bash
 ./build
 ```
+
 #### Verify the installation
 1. To verify the installation, simply run this command
 ```bash
