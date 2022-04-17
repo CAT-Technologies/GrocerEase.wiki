@@ -30,7 +30,7 @@ make
 ```bash
 sudo make install
 ```
-#### Verify the install
+#### Verify the installation
 1. To verify the install, run this command.
 ```bash
 sudo ./x_pigpio
@@ -92,7 +92,7 @@ git pull origin
 ```bash
 ./build
 ```
-#### Verify the install
+#### Verify the installation
 1. To verify the installation, simply run this command
 ```bash
 gpio -v
