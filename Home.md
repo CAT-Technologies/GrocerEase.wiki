@@ -14,5 +14,5 @@ According to a blog published on [Forbes Technology Council](https://www.forbes.
 
 Currently, as the *retail* sector is in the process of adopting this technology, we are at the forefront of experimenting with this technology by launching our first product *GrocerEase*.
 
-## GrocerEase: A revolution that's made in the UK, for the world
-GrocerEase is an open-source project with the objective of building an autonomous cart prototype that uses Bluetooth to track and follow the user.
+## What is GrocerEase? 
+GrocerEase is an open-source project with the objective of building an autonomous cart prototype that uses Bluetooth to track and follow the user. It is primarily built as an autonomous goods carrier cart.
