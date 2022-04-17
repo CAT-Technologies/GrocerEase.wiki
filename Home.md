@@ -12,7 +12,7 @@ According to a blog published on [Forbes Technology Council](https://www.forbes.
   <img src="https://www.maximizemarketresearch.com/wp-content/uploads/2020/06/Global-Autonomous-Robot-Market.png" alt="statistics" width="400"/>
 </p>
 
-Currently, as the *retail* sector is in the process of adopting this technology, we are at the forefront of experimenting with this technology by launching our first product *GrocerEase*.
+Currently, as the *retail* sector is in the process of adopting this technology, we are at the forefront of experimenting with this technology by launching our first product `GrocerEase`.
 
 ## What is GrocerEase? 
 GrocerEase is an open-source project with the objective of building an autonomous cart prototype that uses Bluetooth to track and follow the user. It is primarily built as an autonomous goods carrier cart.
