@@ -54,7 +54,7 @@ git clone https://github.com/joan2937/pigpio
 ```
 
 #### WiringPi
-Generally, `WiringPi` is already available with standard Raspbian systems. This library (and the instructions) are tested on a Raspberry Pi.
+Generally, `WiringPi` is available with standard Raspbian systems. This library (and the instructions) are tested on a Raspberry Pi.
 
 #### Update or install on a Raspbian-lite system
 1. To install, run this command
