@@ -1,6 +1,4 @@
 # Circuit Diagram
 In this section, we illustrate the hardware design methodology and circuit development.
 
-<p align="center">
-  <img src="https://github.com/CAT-Technologies/GrocerEase/blob/devel/utils/hardware/logs/Circuit%20Diagram.jpg" alt="circuit diagram" width="700"/>
-</p>
+![image](https://user-images.githubusercontent.com/20068478/164107047-2647a975-ce32-4a0f-83a0-7f3c421390f2.png)
