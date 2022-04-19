@@ -1,1 +1,0 @@
-Here we show the project specifications
