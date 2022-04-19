@@ -1,7 +1,7 @@
 Welcome to the [GrocerEase](https://github.com/CAT-Technologies/GrocerEase) Wiki!
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CAT-Technologies/GrocerEase/devel/utils/social%20media/logos/logo.jpeg" alt="GrocerEase Logo" width="200"/>
+  <img src="https://raw.githubusercontent.com/CAT-Technologies/GrocerEase/devel/utils/social_media/logos/logo.jpeg" alt="GrocerEase Logo" width="200"/>
 </p>
 
 # About us
