@@ -4,7 +4,7 @@ rssi
 
 *Mode 1 - Rotation*
 
-The system is able to respond to the angles fed instantaneously and perform rotations when all the conditions are met.
+The system is able to respond to the angles fed instantaneously, continuously keep track of an estimate of the heading angle of the robot, and perform rotations by actuating the motors when all the conditions are met.
 
 *Mode 2 - Follow*
 
