@@ -1,5 +1,3 @@
-rssi
-
 **CART**
 
 *Mode 1 - Rotation*
