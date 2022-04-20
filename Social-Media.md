@@ -13,4 +13,5 @@ Have a query? Reach out to us on one of these social media platforms and we will
 </nav>
 
 Our Instagram reels got 2000 views within one hour of posting!
-Invited to M&S Technology Insight Event, 2022 to be held in London Head office!
+<br>
+Invited to M&S Technology Insight Event, 2022 to be held in London Head office in April 2022!
