@@ -1,4 +1,4 @@
-##User Stories, Sprints and Epics
+## User Stories, Sprints and Epics
 A complete agile development model cannot be made without the use of User Stories and Epics. 
 
 We have used GitHub's own brand of these aspects i.e., issues.
@@ -10,4 +10,4 @@ The comparison model can be understood with the following table:
 
 Please checkout our user stories at our [Issues Page](https://github.com/CAT-Technologies/GrocerEase/issues?q=is%3Aissue+is%3Aclosed).
 
-##UML Diagram
+## UML Diagram
