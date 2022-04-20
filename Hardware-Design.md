@@ -5,9 +5,9 @@ In this section, we illustrate the hardware design methodology and circuit devel
 
 # Hardware Sourcing
 
-Please find our detailed excel sheet [here].(https://github.com/CAT-Technologies/GrocerEase/blob/31a6cd7979399f32a9941392c6e84ec8d0bc1cc9/utils/Components_Sourcing&Costing.xlsx)
+Please find our detailed excel sheet [here](https://github.com/CAT-Technologies/GrocerEase/blob/31a6cd7979399f32a9941392c6e84ec8d0bc1cc9/utils/Components_Sourcing&Costing.xlsx)
 
 
 # Hardware logs
 
-Please find our detailed hardware work logs [here].(https://github.com/CAT-Technologies/GrocerEase/blob/31a6cd7979399f32a9941392c6e84ec8d0bc1cc9/utils/hardware_logs/hardware_logs.md)
+Please find our detailed hardware work logs [here](https://github.com/CAT-Technologies/GrocerEase/blob/31a6cd7979399f32a9941392c6e84ec8d0bc1cc9/utils/hardware_logs/hardware_logs.md)
