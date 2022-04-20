@@ -11,3 +11,6 @@ Have a query? Reach out to us on one of these social media platforms and we will
         <a href="mailto:cattechnologiesltd8@gmail.com" target="_blank"><img src="https://img.icons8.com/clouds/100/000000/gmail-new.png" style="width: 36px; vertical-align: middle; margin-right: 5px;"></a>
     </div>
 </nav>
+
+Our Instagram reels got 2000 views within one hour of posting!
+Invited to M&S Technology Insight Event, 2022 to be held in London Head office!
