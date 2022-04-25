@@ -52,3 +52,7 @@ The source code can be found on [Github](https://github.com/joan2937/pigpio) as 
 ```bash
 git clone https://github.com/joan2937/pigpio
 ```
+
+## References
+
+You can find our references listed here: https://github.com/CAT-Technologies/ref-docs
